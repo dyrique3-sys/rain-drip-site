@@ -3,7 +3,7 @@
 import os
 
 OUT = os.path.dirname(os.path.abspath(__file__))
-ASSET_VER = "5"  # bump to bust CSS/JS cache on redeploy
+ASSET_VER = "6"  # bump to bust CSS/JS cache on redeploy
 
 # ---------------------------------------------------------------- brand assets
 def logo(light=False):
@@ -304,8 +304,11 @@ HOME = f'''
 '''
 
 # ---- SHOP -------------------------------------------------------------------
-def prod(ph, name, price, status="Coming Soon", mcls="m-cool"):
-    return (f'<div class="prod"><div class="ph {mcls}" style="color:#fff">{ph}</div>'
+def prod(ph, name, price, status="Coming Soon", mcls="m-cool", img=None):
+    media = (f'<div class="ph photo" style="background-image:url(assets/img/products/{img})" aria-label="{name}"></div>'
+             if img else
+             f'<div class="ph {mcls}" style="color:#fff">{ph}</div>')
+    return (f'<div class="prod">{media}'
             f'<div class="pb"><h4>{name}</h4><div class="st">{status}</div>'
             f'<div class="pz">{price} <small>at launch</small></div>'
             f'<span class="notify">🔔 Notify me</span></div></div>')
@@ -317,6 +320,12 @@ SHOP = f'''
   <p>Everything you need to stay dry, cool, and ready — styled for South Florida. Products arrive at launch on May 1, 2027. Join a waitlist to be first.</p></div>
 </div>
 
+<section style="padding-bottom:0">
+  <div class="wrap center">
+    <img src="assets/img/products/launch-collection.jpg" alt="Rain Drip Official Launch Collection — umbrellas, kids umbrellas & boots, mini fans, fan water bottle, sunglasses, cooling towels and kits" style="max-width:460px;width:100%;border-radius:16px;box-shadow:var(--shadow-sm)">
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <div class="sec-head" style="text-align:left;margin-bottom:28px"><div class="kicker">01 · Stay Cool</div><h2>Beat the heat in style</h2><p style="margin:0">Rechargeable cooling gear and sun-ready accessories for hot Florida days.</p></div>
@@ -324,7 +333,7 @@ SHOP = f'''
       {prod("🪭","Mini Handheld Fans","$19.99",mcls="m-cool")}
       {prod("💨","Portable Misting Fans","$24.99",mcls="m-cool")}
       {prod("🧊","Cooling Towels","$12.99",mcls="m-cool")}
-      {prod("🥤","Cooling Water Bottles","$22.99",mcls="m-cool")}
+      {prod("🥤","Fan Water Bottle","$22.99",mcls="m-cool",img="fan-bottle.jpg")}
       {prod("🕶️","Fashion Sunglasses","$18.99",mcls="m-cool")}
     </div>
   </div>
@@ -336,9 +345,12 @@ SHOP = f'''
     <div class="grid-4">
       {prod("☂️","Compact Umbrellas","$16.99",mcls="m-dry")}
       {prod("🌂","Large Adult Umbrellas","$29.99",mcls="m-dry")}
-      {prod("🧒","Children's Umbrellas","$14.99",mcls="m-dry")}
+      {prod("","Piggy Bubble Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-peppa.jpg")}
+      {prod("","Super Hero Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-spidey.jpg")}
+      {prod("","Sweet Treats Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-candy.jpg")}
+      {prod("","Rescue Squad Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-firetruck.jpg")}
       {prod("🧥","Children's Raincoats","$24.99",mcls="m-dry")}
-      {prod("🥾","Matching Rain Boots","$27.99",mcls="m-dry")}
+      {prod("","Matching Rain Boots","$27.99",mcls="m-dry",img="boots.jpg")}
     </div>
   </div>
 </section>
