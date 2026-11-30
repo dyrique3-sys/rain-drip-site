@@ -330,11 +330,11 @@ SHOP = f'''
   <div class="wrap">
     <div class="sec-head" style="text-align:left;margin-bottom:28px"><div class="kicker">01 · Stay Cool</div><h2>Beat the heat in style</h2><p style="margin:0">Rechargeable cooling gear and sun-ready accessories for hot Florida days.</p></div>
     <div class="grid-4">
-      {prod("🪭","Mini Handheld Fans","$19.99",mcls="m-cool")}
-      {prod("💨","Portable Misting Fans","$24.99",mcls="m-cool")}
-      {prod("🧊","Cooling Towels","$12.99",mcls="m-cool")}
+      {prod("🪭","Mini Handheld Fans","$19.99",mcls="m-cool",img="mini-fan.jpg")}
+      {prod("💨","Portable Misting Fans","$24.99",mcls="m-cool",img="misting-fan.jpg")}
+      {prod("🧊","Cooling Towels","$12.99",mcls="m-cool",img="cooling-towel.jpg")}
       {prod("🥤","Fan Water Bottle","$22.99",mcls="m-cool",img="fan-bottle.jpg")}
-      {prod("🕶️","Fashion Sunglasses","$18.99",mcls="m-cool")}
+      {prod("🕶️","Fashion Sunglasses","$18.99",mcls="m-cool",img="sunglasses.jpg")}
     </div>
   </div>
 </section>
@@ -343,13 +343,13 @@ SHOP = f'''
   <div class="wrap">
     <div class="sec-head" style="text-align:left;margin-bottom:28px"><div class="kicker">02 · Stay Dry</div><h2>Rain, handled</h2><p style="margin:0">Designer-grade umbrellas and rain gear for adults and kids.</p></div>
     <div class="grid-4">
-      {prod("☂️","Compact Umbrellas","$16.99",mcls="m-dry")}
-      {prod("🌂","Large Adult Umbrellas","$29.99",mcls="m-dry")}
+      {prod("☂️","Compact Umbrellas","$16.99",mcls="m-dry",img="umbrella-compact.jpg")}
+      {prod("🌂","Large Adult Umbrellas","$29.99",mcls="m-dry",img="umbrella-large.jpg")}
       {prod("","Piggy Bubble Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-peppa.jpg")}
       {prod("","Super Hero Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-spidey.jpg")}
       {prod("","Sweet Treats Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-candy.jpg")}
       {prod("","Rescue Squad Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-firetruck.jpg")}
-      {prod("🧥","Children's Raincoats","$24.99",mcls="m-dry")}
+      {prod("🧥","Children's Raincoats","$24.99",mcls="m-dry",img="raincoat.jpg")}
       {prod("","Matching Rain Boots","$27.99",mcls="m-dry",img="boots.jpg")}
     </div>
   </div>
@@ -361,7 +361,7 @@ SHOP = f'''
     <div class="grid-3">
       {prod("🎒","Elementary Raincoat + Boot Sets","$44.99","Preorder Interest Open",mcls="m-ready")}
       {prod("📚","Middle-School Essentials Kits","$39.99","Preorder Interest Open",mcls="m-ready")}
-      {prod("🧳","Seasonal Preparedness Kits","$54.99","Coming Soon",mcls="m-ready")}
+      {prod("🧳","Signature Essentials Kit","$54.99","Coming Soon",mcls="m-ready",img="kit.jpg")}
     </div>
     <div class="center mt"><a href="back-to-school.html" class="btn btn-primary btn-lg">Back-to-School Ready →</a></div>
   </div>
