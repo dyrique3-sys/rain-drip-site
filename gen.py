@@ -86,8 +86,8 @@ def footer():
       </div>
     </div>
     <div class="footer-bot">
-      <span>© 2027 Rain Drip LLC · Weather Essentials · South Florida, USA</span>
-      <span><a href="privacy.html">Privacy</a> · <a href="shipping-returns.html">Shipping &amp; Returns</a> · <a href="faq.html">FAQ</a></span>
+      <span>© 2026 Rain Drip LLC · A proudly family-owned South Florida company · Est. 2026 · Miami, FL, USA · Customer care: hello@raindripllc.com</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="shipping-returns.html">Shipping &amp; Returns</a> · <a href="faq.html">FAQ</a> · <a href="contact.html">Contact</a></span>
     </div>
   </div>
 </footer>'''
@@ -190,6 +190,19 @@ HOME = f'''
   </div>
 </section>
 
+<!-- the promise -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">The Rain Drip Promise</div><h2>A brand families can count on</h2><p>Family-owned and built to last — we stand behind every product we make.</p></div>
+    <div class="props">
+      <div class="prop" data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2 4 4 0 017 2c0 5.5-7 10-7 10z"/></svg></div><h4>Family-Owned</h4><p>Proudly built and run by a South Florida family — not a faceless brand.</p></div>
+      <div class="prop" data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.8 6 6.6.6-5 4.3 1.5 6.5-5.9-3.5-5.9 3.5 1.5-6.5-5-4.3 6.6-.6z"/></svg></div><h4>Quality Guaranteed</h4><p>Made for real weather and backed by our satisfaction promise.</p></div>
+      <div class="prop" data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 10V8a6 6 0 0112 0v2M5 10h14v10H5z"/></svg></div><h4>Secure Checkout</h4><p>Safe, encrypted payments you can trust at launch.</p></div>
+      <div class="prop" data-reveal><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 13h13V6H3zM16 9h4l1 4v3h-5zM7 18a2 2 0 11-4 0 2 2 0 014 0zM19 18a2 2 0 11-4 0 2 2 0 014 0z"/></svg></div><h4>Ships Across the U.S.</h4><p>Fast, tracked delivery to families nationwide.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- collections -->
 <section class="bg-mist">
   <div class="wrap">
@@ -278,6 +291,16 @@ HOME = f'''
         <a href="subscription.html" class="btn btn-pink btn-lg">See Subscription Plans</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- vision -->
+<section class="bg-ink" style="background-image:linear-gradient(rgba(7,18,51,.82),rgba(7,18,51,.88)),url(assets/img/miami.jpg);background-size:cover;background-position:center">
+  <div class="wrap center" style="max-width:780px">
+    <div class="kicker" style="color:var(--gold)">Our Vision</div>
+    <h2 style="color:#fff;font-size:clamp(2rem,4.4vw,3rem);line-height:1.08">Built in the 305.<br>Built to go everywhere.</h2>
+    <p style="color:#D4E2FF;font-size:1.08rem;max-width:620px;margin:1em auto 0">Rain Drip started as one South Florida family's answer to unpredictable weather. The dream is bigger — to become the name families everywhere reach for when the forecast turns, from Miami corners to shelves around the world. One umbrella, one fan, one ready family at a time.</p>
+    <div class="foot-tag" style="justify-content:center;margin-top:1.4em"><span class="d">Stay Dry.</span> <span class="c">Stay Cool.</span> <span class="r">Stay Ready.</span></div>
   </div>
 </section>
 
@@ -426,6 +449,19 @@ ABOUT = f'''
       <div class="prop"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></div><h4>Affordability</h4><p>Everyday pricing that families can plan around.</p></div>
       <div class="prop"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2 4 4 0 017 2c0 5.5-7 10-7 10z"/></svg></div><h4>Style</h4><p>Pieces you're proud to carry, rain or shine.</p></div>
       <div class="prop"><div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M9 7a3 3 0 106 0 3 3 0 00-6 0"/></svg></div><h4>Community</h4><p>Rooted in South Florida, connected to the families we serve.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="media-box" style="background-image:linear-gradient(150deg,rgba(7,18,51,.3),rgba(10,92,255,.2)),url(assets/img/stay-dry.jpg);background-size:cover;background-position:center;min-height:360px"></div>
+    <div class="txt">
+      <div class="kicker">A note from our founder</div>
+      <h2>From our family to yours.</h2>
+      <p>Rain Drip was started by a Miami mom who believes a small business can be built with heart — and grow into something that reaches families far beyond the 305. Every umbrella, every fan, every kit is chosen the way we'd choose it for our own: dependable, affordable, and done with pride.</p>
+      <p>We're just getting started, and we'd love for you to grow with us. Thank you for being part of the Rain Drip family.</p>
+      <p style="font-family:var(--disp);font-weight:600;color:var(--blue-ink);font-size:1.15rem;margin-top:.4em">— The Rain Drip Family</p>
     </div>
   </div>
 </section>
