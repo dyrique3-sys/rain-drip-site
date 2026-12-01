@@ -155,7 +155,7 @@ HOME = f'''
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <span class="hero-eyebrow">🌴 South Florida · Weather Essentials</span>
+      <span class="hero-eyebrow">South Florida · Weather Essentials</span>
       <h1>Rain<br>Drip</h1>
       {TAGLINE_TRI}
       <p class="lede">Your everyday destination for stylish weather essentials. From sunny days to unexpected rain, Rain Drip helps you stay prepared for whatever the forecast brings.</p>
@@ -226,7 +226,7 @@ HOME = f'''
 <section class="bg-ink">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker" style="color:var(--gold)">👑 Future Concept · Flagship Preview</div>
+      <div class="kicker" style="color:var(--gold)">Future Concept · Flagship Preview</div>
       <h2>The Umbrella Queen Collection</h2>
       <p>A statement bag that opens into a real umbrella — handbag to umbrella in seconds. Fashion-forward protection for the woman who refuses to choose between style and staying dry.</p>
     </div>
@@ -261,7 +261,7 @@ HOME = f'''
       <div class="box-graphic" data-reveal>
         <div class="ribbon">NEW</div>
         <div style="text-align:center;color:#fff">
-          <div class="emoji">📦</div>
+          <svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="#fff" stroke-width="1.4" style="margin:0 auto"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>
           <div style="font-family:var(--disp);font-weight:700;font-size:1.4rem;margin-top:10px">The Rain Drip Box</div>
           <div style="font-size:.9rem;color:#D4E2FF;margin-top:4px">Delivered every season</div>
         </div>
@@ -271,9 +271,9 @@ HOME = f'''
         <h2 style="font-size:clamp(1.9rem,4vw,2.7rem);color:var(--blue-ink)">Never caught off guard again.</h2>
         <p style="color:var(--gray);margin:.6em 0 1.2em">Subscribe to <b>The Rain Drip Box</b> and get a fresh, seasonally-curated set of weather essentials delivered to your door four times a year — cooling gear for summer, rain-ready picks for storm season, and family favorites for back-to-school. One subscription, always prepared.</p>
         <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:1.6em">
-          <li style="color:var(--gray)">✅ Seasonal essentials, hand-picked & delivered</li>
-          <li style="color:var(--gray)">✅ Members-only pricing + early access to new drops</li>
-          <li style="color:var(--gray)">✅ Pause, skip, or cancel anytime</li>
+          <li style="color:var(--gray)"><span style="color:var(--blue);font-weight:700">✓</span> Seasonal essentials, hand-picked & delivered</li>
+          <li style="color:var(--gray)"><span style="color:var(--blue);font-weight:700">✓</span> Members-only pricing + early access to new drops</li>
+          <li style="color:var(--gray)"><span style="color:var(--blue);font-weight:700">✓</span> Pause, skip, or cancel anytime</li>
         </ul>
         <a href="subscription.html" class="btn btn-pink btn-lg">See Subscription Plans</a>
       </div>
@@ -285,7 +285,7 @@ HOME = f'''
 <section>
   <div class="wrap">
     <div class="promo" data-reveal>
-      <div><h3>Back-to-School Ready 🎒</h3><p>Raincoat + rain-boot preorder sets and weather kits for elementary and middle school.</p></div>
+      <div><h3>Back-to-School Ready</h3><p>Raincoat + rain-boot preorder sets and weather kits for elementary and middle school.</p></div>
       <a href="back-to-school.html" class="btn btn-light btn-lg">Shop Back-to-School</a>
     </div>
   </div>
@@ -311,7 +311,7 @@ def prod(ph, name, price, status="Coming Soon", mcls="m-cool", img=None):
     return (f'<div class="prod">{media}'
             f'<div class="pb"><h4>{name}</h4><div class="st">{status}</div>'
             f'<div class="pz">{price} <small>at launch</small></div>'
-            f'<span class="notify">🔔 Notify me</span></div></div>')
+            f'<span class="notify">Notify me</span></div></div>')
 
 SHOP = f'''
 <div class="page-head">
@@ -330,11 +330,11 @@ SHOP = f'''
   <div class="wrap">
     <div class="sec-head" style="text-align:left;margin-bottom:28px"><div class="kicker">01 · Stay Cool</div><h2>Beat the heat in style</h2><p style="margin:0">Rechargeable cooling gear and sun-ready accessories for hot Florida days.</p></div>
     <div class="grid-4">
-      {prod("🪭","Mini Handheld Fans","$19.99",mcls="m-cool",img="mini-fan.jpg")}
-      {prod("💨","Portable Misting Fans","$24.99",mcls="m-cool",img="misting-fan.jpg")}
-      {prod("🧊","Cooling Towels","$12.99",mcls="m-cool",img="cooling-towel.jpg")}
-      {prod("🥤","Fan Water Bottle","$22.99",mcls="m-cool",img="fan-bottle.jpg")}
-      {prod("🕶️","Fashion Sunglasses","$18.99",mcls="m-cool",img="sunglasses.jpg")}
+      {prod("","Mini Handheld Fans","$19.99",mcls="m-cool",img="mini-fan.jpg")}
+      {prod("","Portable Misting Fans","$24.99",mcls="m-cool",img="misting-fan.jpg")}
+      {prod("","Cooling Towels","$12.99",mcls="m-cool",img="cooling-towel.jpg")}
+      {prod("","Fan Water Bottle","$22.99",mcls="m-cool",img="fan-bottle.jpg")}
+      {prod("","Fashion Sunglasses","$18.99",mcls="m-cool",img="sunglasses.jpg")}
     </div>
   </div>
 </section>
@@ -343,13 +343,13 @@ SHOP = f'''
   <div class="wrap">
     <div class="sec-head" style="text-align:left;margin-bottom:28px"><div class="kicker">02 · Stay Dry</div><h2>Rain, handled</h2><p style="margin:0">Designer-grade umbrellas and rain gear for adults and kids.</p></div>
     <div class="grid-4">
-      {prod("☂️","Compact Umbrellas","$16.99",mcls="m-dry",img="umbrella-compact.jpg")}
-      {prod("🌂","Large Adult Umbrellas","$29.99",mcls="m-dry",img="umbrella-large.jpg")}
+      {prod("","Compact Umbrellas","$16.99",mcls="m-dry",img="umbrella-compact.jpg")}
+      {prod("","Large Adult Umbrellas","$29.99",mcls="m-dry",img="umbrella-large.jpg")}
       {prod("","Piggy Bubble Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-peppa.jpg")}
       {prod("","Super Hero Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-spidey.jpg")}
       {prod("","Sweet Treats Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-candy.jpg")}
       {prod("","Rescue Squad Kids Umbrella","$14.99",mcls="m-dry",img="umbrella-firetruck.jpg")}
-      {prod("🧥","Children's Raincoats","$24.99",mcls="m-dry",img="raincoat.jpg")}
+      {prod("","Children's Raincoats","$24.99",mcls="m-dry",img="raincoat.jpg")}
       {prod("","Matching Rain Boots","$27.99",mcls="m-dry",img="boots.jpg")}
     </div>
   </div>
@@ -359,9 +359,9 @@ SHOP = f'''
   <div class="wrap">
     <div class="sec-head" style="text-align:left;margin-bottom:28px"><div class="kicker">03 · Stay Ready</div><h2>Always prepared</h2><p style="margin:0">Curated kits and preorder sets that keep the whole family weather-ready.</p></div>
     <div class="grid-3">
-      {prod("🎒","Elementary Raincoat + Boot Sets","$44.99","Preorder Interest Open",mcls="m-ready")}
-      {prod("📚","Middle-School Essentials Kits","$39.99","Preorder Interest Open",mcls="m-ready")}
-      {prod("🧳","Signature Essentials Kit","$54.99","Coming Soon",mcls="m-ready",img="kit.jpg")}
+      {prod("","Elementary Raincoat + Boot Sets","$44.99","Preorder Interest Open",mcls="m-ready",img="raincoat-boot-set.jpg")}
+      {prod("","Middle-School Essentials Kits","$39.99","Preorder Interest Open",mcls="m-ready",img="kit-middle.jpg")}
+      {prod("","Signature Essentials Kit","$54.99","Coming Soon",mcls="m-ready",img="kit.jpg")}
     </div>
     <div class="center mt"><a href="back-to-school.html" class="btn btn-primary btn-lg">Back-to-School Ready →</a></div>
   </div>
@@ -373,11 +373,11 @@ SHOP = f'''
     <div class="sec-head"><div class="kicker" style="color:var(--gold)">04 · Future Collections</div><h2>What's next for Rain Drip</h2><p>Innovations on our roadmap. Clearly labeled as future concepts — not currently available for purchase.</p></div>
     <div class="grid-2">
       <div class="col-card" data-reveal>
-        <div class="col-media m-future"><span class="tag">Future Concept</span><h3>👑 Umbrella Queen Collection</h3></div>
+        <div class="col-media" style="background-image:linear-gradient(150deg,rgba(7,18,51,.5),rgba(10,92,255,.3)),url(assets/img/products/umbrella-queen.jpg);background-size:cover;background-position:center"><span class="tag">Future Concept</span><h3>Umbrella Queen Collection</h3></div>
         <div class="col-body"><p style="color:var(--gray)">A statement handbag that transforms into a real, full-size umbrella in seconds — fashion-forward, spacious, and fully waterproof. Five signature colorways: Signature Multi, Lavender Dream, Sunny Vibes, Ocean Breeze & Onyx Drip.</p><div class="col-foot"><span class="pill pill-future">Not yet available · Notify me</span></div></div>
       </div>
       <div class="col-card" data-reveal>
-        <div class="col-media m-future" style="background:linear-gradient(150deg,#0A2A8A,#19D3CC)"><span class="tag">Future Concept</span><h3>🌦️ Rain Drip Weather Stations</h3></div>
+        <div class="col-media m-future" style="background:linear-gradient(150deg,#0A2A8A,#19D3CC)"><span class="tag">Future Concept</span><h3>Rain Drip Weather Stations</h3></div>
         <div class="col-body"><p style="color:var(--gray)">Smart weather-essentials vending machines — grab an umbrella, fan, or poncho the moment the forecast turns, right where you are. Coming to high-traffic South Florida spots.</p><div class="col-foot"><span class="pill pill-future">Not yet available · Notify me</span></div></div>
       </div>
     </div>
@@ -442,7 +442,7 @@ ABOUT = f'''
 # ---- BACK TO SCHOOL ---------------------------------------------------------
 BTS = f'''
 <div class="page-head" style="background-image:linear-gradient(150deg,rgba(0,51,204,.82),rgba(236,10,141,.8)),url(assets/img/kids.jpg);background-size:cover;background-position:center"><div class="wrap"><div class="breadcrumb" style="color:#fff;opacity:.85">Home · Back-to-School Ready</div>
-<h1>Back-to-School Ready 🎒</h1><p>Weather-proof the school year. Raincoat + rain-boot sets and preparedness kits for elementary and middle schoolers.</p></div></div>
+<h1>Back-to-School Ready</h1><p>Weather-proof the school year. Raincoat + rain-boot sets and preparedness kits for elementary and middle schoolers.</p></div></div>
 
 <section>
   <div class="wrap">
@@ -465,7 +465,7 @@ BTS = f'''
         <div class="field"><label>Grade level</label><select name="grade"><option>Elementary</option><option>Middle school</option><option>Both</option></select></div>
         <div class="field"><label>What are you most interested in?</label><textarea name="interest" placeholder="e.g. raincoat + boot set for a 2nd grader, middle-school kit…"></textarea></div>
         <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">Reserve My Interest</button>
-        <div class="form-ok">🎉 You're on the list! We'll reach out first when Back-to-School sets go live.</div>
+        <div class="form-ok">You're on the list! We'll reach out first when Back-to-School sets go live.</div>
       </form>
     </div>
   </div>
@@ -476,7 +476,7 @@ BTS = f'''
 COMING = f'''
 <section class="hero" style="min-height:auto">
   <div class="wrap" style="position:relative;z-index:2;text-align:center;padding:80px 0 90px;max-width:820px;margin:0 auto">
-    <span class="hero-eyebrow">🚀 Launching May 1, 2027</span>
+    <span class="hero-eyebrow">Launching May 1, 2027</span>
     <h1 style="font-size:clamp(2.6rem,8vw,5rem);margin:.3em 0">Something's<br>dripping soon.</h1>
     {TAGLINE_TRI}
     <p class="lede" style="margin:1em auto 1.6em;max-width:48ch">Rain Drip is almost here. Join the launch list for early access, launch-day perks, and the first look at the Umbrella Queen Collection.</p>
@@ -493,10 +493,10 @@ COMING = f'''
   <div class="wrap">
     <div class="sec-head"><div class="kicker">On the way</div><h2>What you'll be able to shop</h2></div>
     <div class="grid-4">
-      <div class="prod"><div class="ph m-cool" style="color:#fff">🪭</div><div class="pb"><h4>Stay Cool</h4><div class="st">Fans · misters · cooling gear</div></div></div>
-      <div class="prod"><div class="ph m-dry" style="color:#fff">☂️</div><div class="pb"><h4>Stay Dry</h4><div class="st">Umbrellas · raincoats · boots</div></div></div>
-      <div class="prod"><div class="ph m-ready" style="color:#fff">🎒</div><div class="pb"><h4>Stay Ready</h4><div class="st">Family & school kits</div></div></div>
-      <div class="prod"><div class="ph m-future" style="color:#fff">👑</div><div class="pb"><h4>Umbrella Queen</h4><div class="st">Future flagship concept</div></div></div>
+      <div class="prod"><div class="ph photo" style="background-image:url(assets/img/products/mini-fan.jpg)"></div><div class="pb"><h4>Stay Cool</h4><div class="st">Fans · misters · cooling gear</div></div></div>
+      <div class="prod"><div class="ph photo" style="background-image:url(assets/img/products/umbrella-compact.jpg)"></div><div class="pb"><h4>Stay Dry</h4><div class="st">Umbrellas · raincoats · boots</div></div></div>
+      <div class="prod"><div class="ph photo" style="background-image:url(assets/img/products/raincoat-boot-set.jpg)"></div><div class="pb"><h4>Stay Ready</h4><div class="st">Family &amp; school kits</div></div></div>
+      <div class="prod"><div class="ph photo" style="background-image:url(assets/img/products/umbrella-queen.jpg)"></div><div class="pb"><h4>Umbrella Queen</h4><div class="st">Future flagship concept</div></div></div>
     </div>
   </div>
 </section>
@@ -513,9 +513,9 @@ CONTACT = f'''
       <h2>Let's talk weather.</h2>
       <p>Whether you're a customer-to-be, a school or family group, a retail partner, or press — drop us a line and the Rain Drip team will get back to you.</p>
       <div style="display:flex;flex-direction:column;gap:16px;margin-top:24px">
-        <div><div style="font-family:var(--disp);font-weight:600;color:var(--blue-ink)">📧 Email</div><a href="mailto:hello@raindripllc.com" style="color:var(--blue)">hello@raindripllc.com</a></div>
-        <div><div style="font-family:var(--disp);font-weight:600;color:var(--blue-ink)">📍 Based in</div><span style="color:var(--gray)">South Florida, USA</span></div>
-        <div><div style="font-family:var(--disp);font-weight:600;color:var(--blue-ink)">🛍️ Payments</div><span style="color:var(--gray)">Secure checkout via Square at launch</span></div>
+        <div><div style="font-family:var(--disp);font-weight:600;color:var(--blue-ink)">Email</div><a href="mailto:hello@raindripllc.com" style="color:var(--blue)">hello@raindripllc.com</a></div>
+        <div><div style="font-family:var(--disp);font-weight:600;color:var(--blue-ink)">Based in</div><span style="color:var(--gray)">South Florida, USA</span></div>
+        <div><div style="font-family:var(--disp);font-weight:600;color:var(--blue-ink)">Payments</div><span style="color:var(--gray)">Secure checkout via Square at launch</span></div>
         <div>{SOCIAL.replace('socials','socials').replace('background:rgba(255,255,255,.08)','background:#EAF1FF')}</div>
       </div>
     </div>
@@ -526,7 +526,7 @@ CONTACT = f'''
         <div class="field"><label>I'm reaching out about…</label><select name="topic"><option>General question</option><option>Preorder / product interest</option><option>Wholesale / retail partnership</option><option>Press / media</option><option>Other</option></select></div>
         <div class="field"><label>Message</label><textarea name="message" required></textarea></div>
         <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">Send Message</button>
-        <div class="form-ok">✅ Thanks! Your message is in — we'll be in touch soon.</div>
+        <div class="form-ok">Thanks! Your message is in — we'll be in touch soon.</div>
       </form>
     </div>
   </div>
@@ -600,7 +600,7 @@ def chk(t): return f'<li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"
 SUB = f'''
 <div class="page-head" style="background-image:linear-gradient(150deg,rgba(7,18,51,.82),rgba(236,10,141,.72)),url(assets/img/stay-dry.jpg);background-size:cover;background-position:center">
   <div class="wrap"><div class="breadcrumb" style="color:#fff;opacity:.85">Home · Subscription</div>
-  <h1>The Rain Drip Box 📦</h1>
+  <h1>The Rain Drip Box</h1>
   <p>A seasonally-curated box of weather essentials, delivered to your door four times a year. One subscription — always dry, always cool, always ready.</p></div>
 </div>
 
@@ -647,7 +647,7 @@ SUB = f'''
         <a href="#reserve" class="btn btn-pink btn-lg" style="justify-content:center">Reserve My Box</a>
       </div>
       <div class="plan" data-reveal>
-        <h3>👑 Umbrella Queen Club</h3>
+        <h3>Umbrella Queen Club</h3>
         <div class="price">$79<span>/season</span></div>
         <div class="per">Billed quarterly · ~$26/mo</div>
         <ul>
@@ -673,7 +673,7 @@ SUB = f'''
         <div class="field"><label>Email</label><input type="email" name="email" required></div>
         <div class="field"><label>Which box?</label><select name="plan"><option>Solo Drip — $24/season</option><option>Family Drip — $49/season</option><option>Umbrella Queen Club — $79/season</option><option>Not sure yet</option></select></div>
         <button type="submit" class="btn btn-pink btn-lg" style="width:100%;justify-content:center">Reserve My Box</button>
-        <div class="form-ok">🎉 You're reserved! We'll email you the moment The Rain Drip Box goes live — with your founding-member pricing locked in.</div>
+        <div class="form-ok">You're reserved! We'll email you the moment The Rain Drip Box goes live — with your founding-member pricing locked in.</div>
       </form>
     </div>
   </div>
