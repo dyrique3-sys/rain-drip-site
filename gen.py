@@ -3,7 +3,7 @@
 import os
 
 OUT = os.path.dirname(os.path.abspath(__file__))
-ASSET_VER = "6"  # bump to bust CSS/JS cache on redeploy
+ASSET_VER = "7"  # bump to bust CSS/JS cache on redeploy
 
 # ---------------------------------------------------------------- brand assets
 def logo(light=False):
@@ -152,28 +152,23 @@ SCRIM_READY = 'linear-gradient(150deg,rgba(0,51,204,.5),rgba(236,10,141,.5))'
 
 # ---- HOME -------------------------------------------------------------------
 HOME = f'''
-<section class="hero">
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <span class="hero-eyebrow">South Florida · Weather Essentials</span>
-      <h1>Rain<br>Drip</h1>
-      {TAGLINE_TRI}
-      <p class="lede">Your everyday destination for stylish weather essentials. From sunny days to unexpected rain, Rain Drip helps you stay prepared for whatever the forecast brings.</p>
-      <div class="hero-cta">
-        <a href="shop.html" class="btn btn-light btn-lg">Explore Collections</a>
-        <a href="coming-soon.html" class="btn btn-ghost btn-lg" style="color:#fff;border-color:#fff">Coming May 1, 2027</a>
-      </div>
-      {waitlist_inline()}
-      <p class="wl-note">No spam — just first dibs on the drop + early-list perks.</p>
-    </div>
-    <div class="hero-art">
-      <div class="hero-photo">
-        <img src="assets/img/hero.jpg" alt="Stylish woman with a colorful Rain Drip umbrella in the rain" loading="eager">
-        <div class="cd-float">
-          <div class="lab-top">Official launch in</div>
-          {countdown_block()}
+<section class="hero hero-banner">
+  <div class="wrap">
+    <div class="banner-grid">
+      <div class="banner-photo bp-left"><img src="assets/img/hero.jpg" alt="Rain Drip — ready for any forecast" loading="eager"><span class="ph-flag">Your photo here</span></div>
+      <div class="banner-mid">
+        <span class="hero-eyebrow">South Florida · Weather Essentials</span>
+        <div class="banner-logo">{logo(light=True)}</div>
+        {TAGLINE_TRI}
+        <p class="lede">Your everyday destination for stylish weather essentials. From sunny days to unexpected rain, Rain Drip helps you stay prepared for whatever the forecast brings.</p>
+        <div class="hero-cta">
+          <a href="shop.html" class="btn btn-light btn-lg">Explore Collections</a>
+          <a href="coming-soon.html" class="btn btn-ghost btn-lg" style="color:#fff;border-color:#fff">Coming May 1, 2027</a>
         </div>
+        {waitlist_inline()}
+        <div class="banner-cd"><span class="cd-lab">Official launch in</span>{countdown_block()}</div>
       </div>
+      <div class="banner-photo bp-right"><img src="assets/img/kids.jpg" alt="Rain Drip kids ready for rain" loading="eager"><span class="ph-flag">Your kids here</span></div>
     </div>
   </div>
 </section>
